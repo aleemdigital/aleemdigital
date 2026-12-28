@@ -1,16 +1,20 @@
-## Hi there 👋
+# Aleem Shahzad Digital
 
-<!--
-**aleemdigital/aleemdigital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital Growth. Creative Solutions.**
 
-Here are some ideas to get you started:
+## Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SEO & Backlinks
+- Guest Posting
+- Full-Stack Development
+- Video Editing
+
+Also: Applied AI & Business Systems
+
+## Contact
+
+- Email: aleemssg@gmail.com
+
+
+
+
